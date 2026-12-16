@@ -142,9 +142,9 @@ int main()
 
     int result2 = compareVersionII(version1, version2);
 
-    cout << "\nTwo Pointers Result: " << result1 << endl;
-
-    cout << "Stringstream Result: " << result2 << endl;
+    cout << "\nTwo Pointers Results: " << endl;
+    result1 == 0 ? cout << "Both are same." << endl : cout << "Both are different." << endl;  
+    result2 == 0 ? cout << "Both are same." << endl : cout << "Both are different." << endl;  
 
     return 0;
 }
