@@ -161,9 +161,6 @@ Each solution file contains:
 | 8 | Bit Manipulation | 0/X | ✅ Done |
 | 9 | Stack & Queues | 0/X | ✅ Done |
 | 10 | Sliding Window | 0/X | ✅ Done |
-
-From here, I am following Striver's new ATOZ Sheet folder structure
-
 | 11 | Heaps | 0/X | ✅ Done |
 | 12 | Greedy | 0/X | ✅ Done |
 | 13 | Binary Trees | 0/X | ✅ Done |
